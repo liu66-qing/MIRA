@@ -141,4 +141,4 @@ python -m pytest apps/api/tests
 
 ## 许可证
 
-当前项目用于比赛与个人作品集展示。正式开源许可证可在后续发布前补充。
+本项目使用 MIT License，详见 [LICENSE](LICENSE)。
