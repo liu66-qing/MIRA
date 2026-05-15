@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ref-soft-commute",
+    "title": "清透通勤路径",
+    "tags": ["daily_work", "interview", "soft", "beginner", "muted"],
+    "reason": "降低色彩噪音，把注意力集中在肤色均匀、眉眼清晰和唇色气色上。",
+    "steps": ["低遮瑕均匀肤色", "灰棕眉眼增加秩序", "低饱和唇颊统一气色"],
+    "citations": ["MIRA seed: office-soft-01"]
+  },
+  {
+    "id": "ref-clear-date",
+    "title": "透明气色路径",
+    "tags": ["date", "travel", "clear", "fresh", "dry"],
+    "reason": "用更轻的底妆和更明确的颊唇色制造亲和力，避免厚重修饰。",
+    "steps": ["保湿底妆保留皮肤纹理", "杏粉腮红放在面中", "唇色选择比自然唇深半阶"],
+    "citations": ["MIRA seed: fresh-date-02"]
+  },
+  {
+    "id": "ref-defined-formal",
+    "title": "利落正式路径",
+    "tags": ["formal", "interview", "structure", "high", "office"],
+    "reason": "通过眉峰、眼线尾部和哑光底妆建立边界感，适合高信息密度场景。",
+    "steps": ["压低底妆光泽", "眉形保留清晰下边界", "眼尾只拉长不加粗"],
+    "citations": ["MIRA seed: formal-defined-03"]
+  },
+  {
+    "id": "ref-soft-mature",
+    "title": "柔和成熟路径",
+    "tags": ["mature", "balanced", "muted", "formal", "daily_work"],
+    "reason": "减少可爱感元素，保留柔和边缘和稳定色相，显得可信但不强势。",
+    "steps": ["底妆控制在半哑光", "唇色选豆沙或玫瑰棕", "发型保留低层次线条"],
+    "citations": ["MIRA seed: mature-soft-04"]
+  }
+]
+

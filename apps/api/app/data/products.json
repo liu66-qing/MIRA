@@ -1,0 +1,57 @@
+[
+  {
+    "id": "base-001",
+    "name": "轻薄持妆粉底液",
+    "category": "base",
+    "price_cny": 168,
+    "skin_types": ["oily", "combination", "normal"],
+    "scenarios": ["daily_work", "interview", "formal"],
+    "tags": ["soft-matte", "long-wear", "commute"]
+  },
+  {
+    "id": "base-002",
+    "name": "保湿光泽气垫",
+    "category": "base",
+    "price_cny": 129,
+    "skin_types": ["dry", "sensitive", "normal"],
+    "scenarios": ["date", "travel", "daily_work"],
+    "tags": ["hydrating", "low-coverage", "fresh"]
+  },
+  {
+    "id": "lip-001",
+    "name": "低饱和豆沙唇釉",
+    "category": "lip",
+    "price_cny": 89,
+    "skin_types": ["dry", "oily", "combination", "sensitive", "normal"],
+    "scenarios": ["daily_work", "interview", "date"],
+    "tags": ["muted", "beginner", "soft"]
+  },
+  {
+    "id": "eye-001",
+    "name": "灰棕基础眼影盘",
+    "category": "eye",
+    "price_cny": 159,
+    "skin_types": ["dry", "oily", "combination", "sensitive", "normal"],
+    "scenarios": ["daily_work", "interview", "formal"],
+    "tags": ["structure", "neutral", "office"]
+  },
+  {
+    "id": "blush-001",
+    "name": "透明感杏粉腮红",
+    "category": "cheek",
+    "price_cny": 76,
+    "skin_types": ["dry", "combination", "normal", "sensitive"],
+    "scenarios": ["date", "travel", "daily_work"],
+    "tags": ["clear", "soft", "fresh"]
+  },
+  {
+    "id": "fix-001",
+    "name": "控油定妆喷雾",
+    "category": "setting",
+    "price_cny": 119,
+    "skin_types": ["oily", "combination"],
+    "scenarios": ["travel", "formal", "daily_work"],
+    "tags": ["long-wear", "oil-control"]
+  }
+]
+

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "skills": {
+    "Backend Architect": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "6ff08dfb4d91354a364f1724819ae3c0bfb7824c40cf3286508cd91aa266f67a"
+    },
+    "code-reviewer": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "4132ec924fd1cbd0fded6a17aa16db2aba32f64981d6abd1bdfc66e0211b5d18"
+    },
+    "implementation-planner": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "98301ef512ea5ef387d59f0da12d6ad462f53b9b9d9dc6f47b1e66d06a5ac84f"
+    },
+    "langgraph-workflows": {
+      "source": "langconfig/langconfig",
+      "sourceType": "github",
+      "skillPath": "backend/skills/builtin/langgraph-workflows/SKILL.md",
+      "computedHash": "81bb834726caf627b2463810d3892b013bd99744d1755ab41c76c72c326f1b99"
+    },
+    "supabase": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/supabase/SKILL.md",
+      "computedHash": "5e179217b674b2c9617e54b09578b1119a315c784c22a9f22d940926de082d87"
+    },
+    "supabase-postgres-best-practices": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "computedHash": "8e41c7417894e6f394614ee7ca3ee5322b1e58d890255d441f42dea98732597f"
+    }
+  }
+}

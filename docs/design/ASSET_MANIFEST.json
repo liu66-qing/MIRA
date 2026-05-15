@@ -1,0 +1,222 @@
+{
+  "$schema": "https://mira.local/schemas/asset-manifest.v1.json",
+  "version": "0.1.0",
+  "generatedAt": "2026-05-14",
+  "sourceRoot": "素材png",
+  "publicRoot": "/assets/mira",
+  "referenceScreens": [
+    {
+      "id": "workbench-default",
+      "source": "素材png/工作台.png",
+      "width": 1586,
+      "height": 992,
+      "description": "默认工作台：左侧导航、镜子、中间上传/进度/信封区域。"
+    },
+    {
+      "id": "workbench-envelope-open",
+      "source": "素材png/工作台信封展开.png",
+      "width": 1586,
+      "height": 992,
+      "description": "信封打开后的空白信纸状态。"
+    },
+    {
+      "id": "workbench-agent-drawer-open",
+      "source": "素材png/工作台右边栏弹出.png",
+      "width": 1586,
+      "height": 992,
+      "description": "右侧智能体工作流抽屉展开状态。"
+    }
+  ],
+  "implementationNotes": {
+    "mirrorDecision": "镜子应作为独立组件叠在工作台背景之上，而不是烘焙进背景图。镜面区域承载 NPC 对话框式表单、选项、自定义输入、提交与取消按钮。",
+    "envelopeDecision": "信封与火漆印章分层渲染。印章是按钮；结果准备好后点击触发白光闪现，再切换到打开信纸视图。",
+    "drawerDecision": "右侧抽屉由面板、把手、关闭按钮和智能体节点组成。抽屉状态需要和后端 trace/progress 数据绑定。"
+  },
+  "assets": [
+    {
+      "id": "workbench-bg",
+      "path": "/assets/mira/background/workbench-bg.png",
+      "source": "素材png/背景.png",
+      "status": "ready",
+      "width": 1586,
+      "height": 992,
+      "usage": "工作台全屏底图，包含暗绿雕花墙面与主版式空间。"
+    },
+    {
+      "id": "mirror-full-empty",
+      "path": "/assets/mira/mirror/mirror-full-empty.png",
+      "source": "素材png/组件/镜子.png",
+      "status": "ready-composite",
+      "width": 948,
+      "height": 1659,
+      "usage": "镜子完整空状态。当前含镜框与雾面，表单内容覆盖在镜面内。"
+    },
+    {
+      "id": "mira-logo",
+      "path": "/assets/mira/nav/mira-logo.png",
+      "source": "素材png/logo.png",
+      "status": "ready",
+      "width": 1448,
+      "height": 1086,
+      "usage": "MIRA 品牌标识；实际 UI 中按容器裁切/缩放。"
+    },
+    {
+      "id": "nav-drawer-composite",
+      "path": "/assets/mira/nav/nav-drawer-composite.png",
+      "source": "素材png/组件/左抽屉.png",
+      "status": "ready-composite",
+      "width": 724,
+      "height": 2172,
+      "usage": "左侧导航复合图。若要逐项高亮，应后续从 Figma/Canva 导出按钮和图标切片。"
+    },
+    {
+      "id": "upload-card",
+      "path": "/assets/mira/cards/upload-card.png",
+      "source": "素材png/组件/上传图片模块.png",
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "usage": "上传图片卡片边框与装饰。文本、文件控件和错误状态用 HTML 覆盖。"
+    },
+    {
+      "id": "preference-card",
+      "path": "/assets/mira/cards/preference-card.png",
+      "source": "素材png/组件/偏好模块.png",
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "usage": "偏好卡片边框与装饰。偏好表单控件用 HTML 覆盖。"
+    },
+    {
+      "id": "progress-row",
+      "path": "/assets/mira/cards/progress-row.png",
+      "source": "素材png/组件/进度条模块边框.png",
+      "status": "ready-composite",
+      "width": 1448,
+      "height": 1086,
+      "usage": "进度行复合资产。建议用 CSS/HTML 重建真实进度条，仅保留纹理和装饰参考。"
+    },
+    {
+      "id": "progress-icons-composite",
+      "path": "/assets/mira/progress/progress-icons-composite.png",
+      "source": "素材png/组件/进度条图标.png",
+      "status": "ready-composite",
+      "width": 1448,
+      "height": 1086,
+      "usage": "Reading/Analyzing/Matching/Styling/Report 图标合集，后续可切为单独图标。"
+    },
+    {
+      "id": "envelope-closed",
+      "path": "/assets/mira/envelope/envelope-closed.png",
+      "source": "素材png/组件/信封.png",
+      "status": "ready",
+      "width": 1448,
+      "height": 1086,
+      "usage": "闭合信封主体。"
+    },
+    {
+      "id": "wax-seal",
+      "path": "/assets/mira/envelope/wax-seal.png",
+      "source": "素材png/组件/火漆印章.png",
+      "status": "ready",
+      "width": 1254,
+      "height": 1254,
+      "usage": "可点击火漆印章按钮。白光和脉冲用 CSS 动画生成。"
+    },
+    {
+      "id": "paper-open-blank",
+      "path": "/assets/mira/envelope/paper-open-blank.png",
+      "source": "素材png/组件/空白信纸.png",
+      "status": "ready",
+      "width": 1254,
+      "height": 1254,
+      "usage": "信封打开后的空白信纸背景。"
+    },
+    {
+      "id": "section-divider",
+      "path": "/assets/mira/paper/section-divider.png",
+      "source": "素材png/组件/小标题两侧金色分割线.png",
+      "status": "ready",
+      "width": 2172,
+      "height": 724,
+      "usage": "信纸内容区标题分割线。"
+    },
+    {
+      "id": "creator-card-frame",
+      "path": "/assets/mira/paper/creator-card-frame.png",
+      "source": "素材png/组件/博主卡片边框.png",
+      "status": "ready",
+      "width": 1086,
+      "height": 1448,
+      "usage": "博主相似度卡片边框。"
+    },
+    {
+      "id": "agent-drawer-panel",
+      "path": "/assets/mira/drawer/agent-drawer-panel.png",
+      "source": "素材png/抽屉背景.png",
+      "status": "ready",
+      "width": 724,
+      "height": 2172,
+      "usage": "右侧智能体工作流抽屉面板。"
+    },
+    {
+      "id": "drawer-handle",
+      "path": "/assets/mira/drawer/drawer-handle.png",
+      "source": "素材png/组件/抽屉把手.png",
+      "status": "ready",
+      "width": 1254,
+      "height": 1254,
+      "usage": "右侧抽屉展开把手。"
+    }
+  ],
+  "inferredAssets": [
+    {
+      "id": "product-card-frame",
+      "path": "/assets/mira/paper/product-card-frame.png",
+      "source": "素材png/组件/图标/717f1831-c0e0-4a2a-9899-533de439956c.png",
+      "status": "inferred-low-confidence",
+      "usage": "暂作产品/档案卡装饰占位，建议重导出真实产品卡边框。"
+    },
+    {
+      "id": "style-panel-frame",
+      "path": "/assets/mira/paper/style-panel-frame.png",
+      "source": "素材png/组件/图标/93784703-a0cb-43da-9275-e07036aae80e.png",
+      "status": "inferred-low-confidence",
+      "usage": "暂作偏好/风格面板装饰占位，建议重导出真实面板边框。"
+    },
+    {
+      "id": "compass-button",
+      "path": "/assets/mira/nav/compass-button.png",
+      "source": "素材png/组件/图标/89fdd4b4-2bbe-403d-8b10-2cb360785141.png",
+      "status": "inferred",
+      "usage": "底部/顶部罗盘按钮。"
+    }
+  ],
+  "pendingExports": [
+    "/assets/mira/mirror/mirror-frame.png",
+    "/assets/mira/mirror/mirror-fog-surface.png",
+    "/assets/mira/nav/nav-button-active.png",
+    "/assets/mira/nav/nav-button-normal.png",
+    "/assets/mira/nav/icon-home.png",
+    "/assets/mira/nav/icon-workbench.png",
+    "/assets/mira/nav/icon-archive.png",
+    "/assets/mira/topbar/user-icon.png",
+    "/assets/mira/progress/bar-track.png",
+    "/assets/mira/progress/bar-fill-gold.png",
+    "/assets/mira/progress/status-done.png",
+    "/assets/mira/progress/status-idle.png",
+    "/assets/mira/progress/icon-reading.png",
+    "/assets/mira/progress/icon-analyzing.png",
+    "/assets/mira/progress/icon-styling.png",
+    "/assets/mira/progress/icon-report.png",
+    "/assets/mira/envelope/wax-seal-glow.png",
+    "/assets/mira/paper/copy-button.png",
+    "/assets/mira/paper/save-archive-button.png",
+    "/assets/mira/drawer/close-button.png",
+    "/assets/mira/drawer/agent-orchestrator.png",
+    "/assets/mira/drawer/agent-vision.png",
+    "/assets/mira/drawer/agent-style.png",
+    "/assets/mira/drawer/agent-beauty.png",
+    "/assets/mira/drawer/agent-report.png"
+  ]
+}
