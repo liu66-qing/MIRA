@@ -21,3 +21,4 @@ apps/api/app/data/task_store.json
 .claude/
 素材png/
 mira_api.egg-info/
+test_relay.py

@@ -3,6 +3,7 @@
 import json
 import os
 import sys
+import time
 from io import BytesIO
 from pathlib import Path
 
@@ -25,7 +26,7 @@ def client() -> TestClient:
 
 
 def test_analyze_returns_task_id(client: TestClient) -> None:
-    """POST /api/analyze returns a task_id."""
+    """POST /api/analyze returns a task_id and exposes the polling contract."""
     prefs = {
         "age_range": "25-30",
         "scenario": "daily_work",
@@ -45,9 +46,22 @@ def test_analyze_returns_task_id(client: TestClient) -> None:
     assert response.status_code == 202
     payload = response.json()
     assert "task_id" in payload
-    assert payload["status"] == "completed"
+    assert payload["status"] in {"queued", "running", "completed"}
     assert payload["links"]["result"]
     assert payload["links"]["trace"]
+
+    result_payload = None
+    for _ in range(20):
+        result_response = client.get(payload["links"]["result"])
+        assert result_response.status_code == 200
+        result_payload = result_response.json()
+        if result_payload["status"] in {"completed", "partial"}:
+            break
+        time.sleep(0.05)
+
+    assert result_payload is not None
+    assert result_payload["status"] in {"completed", "partial"}
+    assert result_payload["result"] is not None
 
 
 def test_analyze_result_has_full_structure(client: TestClient) -> None:
